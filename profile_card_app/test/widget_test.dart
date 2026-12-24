@@ -94,6 +94,16 @@ void main() {
       expect(launchedUris.length, 2);
       expect(launchedUris[0].scheme, 'mailto');
       expect(launchedUris[0].path, ProfileData.current.email);
+      expect(
+        launchedUris[0].query,
+        'subject=${Uri.encodeComponent(ProfileData.current.emailSubject)}',
+      );
+      expect(launchedUris[0].query, isNot(contains('+')));
+      expect(
+        launchedUris[0].toString(),
+        'mailto:${ProfileData.current.email}'
+        '?subject=Hello%20M.%20Aswin%20Muthaiya',
+      );
       expect(launchedUris[1].toString(), ProfileData.current.linkedInUrl);
       expect(launchModes[1], LaunchMode.externalApplication);
 

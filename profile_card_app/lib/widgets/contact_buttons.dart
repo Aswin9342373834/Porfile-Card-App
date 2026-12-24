@@ -28,10 +28,11 @@ class ContactButtons extends StatelessWidget {
   }
 
   Future<void> _openEmail(BuildContext context) async {
+    final encodedSubject = Uri.encodeComponent(emailSubject);
     final uri = Uri(
       scheme: 'mailto',
       path: email,
-      queryParameters: <String, String>{'subject': emailSubject},
+      query: 'subject=$encodedSubject',
     );
 
     try {
