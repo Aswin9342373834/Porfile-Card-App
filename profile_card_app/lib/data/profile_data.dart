@@ -40,6 +40,6 @@ class ProfileData {
     // Placeholder contact values — replace with your actual email & LinkedIn URL.
     email: 'aswinmuthaiya43@gmail.com',
     emailSubject: 'Hello M. Aswin Muthaiya',
-    linkedInUrl: 'https://www.linkedin.com/in/m-aswin-muthaiya-50491b350/',
+    linkedInUrl: 'https://www.linkedin.com/in/m-aswin-muthaiya-50491b350?utm_source=share_via&utm_content=profile&utm_medium=member_android',
   );
 }
