@@ -1,48 +1,242 @@
-VirtualWorks App Development internship
-Task 1: Profile Card App: Your First Mobile App
-============================================================
+# Profile Card App
 
-Placeholder avatars, theme files for three stacks, link-opening snippets and a wireframe for
-the profile card.
+### Task 1 – Your First Mobile Application
 
-WHAT IS INSIDE
---------------
-- avatars/
-    6 illustrated placeholder avatars (512 x 512 PNG) to use until you add your own photo.
-- large_font_check.md
-    How to test your screen with a bigger system font size on Android and iOS.
-- open_links_snippets.md
-    How to open the email app and a web link from a button in Flutter, React Native and
-    Kotlin, including the Android 11+ "queries" step.
-- profile_card_wireframe.png
-    A simple layout sketch of the profile card in portrait.
-- theme/compose_theme.kt
-    Android (Kotlin, Jetpack Compose): a colour scheme and typography in one place.
-- theme/flutter_theme.dart
-    Flutter: colours and text styles defined in one ThemeData.
-- theme/react_native_theme.js
-    React Native (Expo): colours, spacing and font sizes in one file.
+A modern, responsive mobile application built using **Flutter and Dart** to showcase personal profile information, technical skills, and professional contact details through a clean and intuitive interface.
 
-USEFUL LINKS
-------------
-- Flutter: get started: https://docs.flutter.dev/get-started
-- Expo (React Native): get started: https://docs.expo.dev/get-started/introduction/
-- Android Studio: Kotlin and Compose: https://developer.android.com/get-started/overview
+\<p align="center">
+&#x20; \<img src="screenshots/portrait.png" alt="Profile Card App - Portrait View" width="280"/>
+\</p>
 
-HOW TO USE THESE FILES
-----------------------
-1. Pick your stack and follow its official setup guide (links below), then run the starter
-   app.
-2. Use profile_card_wireframe.png as a starting layout and one of the avatars until you add
-   your own photo.
-3. Copy the theme file for your stack and change the colours and sizes there, not in each
-   widget.
-4. Make the buttons work with open_links_snippets.md, then test with a large system font
-   (large_font_check.md).
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Flutter-Framework-02569B?logo=flutter&logoColor=white](https://img.shields.io/badge/Flutter-Framework-02569B?logo=flutter\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Dart-Programming%20Language-0175C2?logo=dart&logoColor=white](https://img.shields.io/badge/Dart-Programming%20Language-0175C2?logo=dart\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Material%203-UI%20Design-6750A4](https://img.shields.io/badge/Material%203-UI%20Design-6750A4)" />
+&#x20; \<img src="[https://img.shields.io/badge/Platform-Android-green](https://img.shields.io/badge/Platform-Android-green)" />
+\</p>
 
-GOOD TO KNOW
-------------
-- Do not put API keys, passwords or personal phone numbers in your repository.
+---
 
-These files were made by VirtualWorks for internship practice. You may use them in this
-task and show your finished work in your portfolio.
+## 1. Project Overview
+
+The **Profile Card App** is a Flutter-based mobile application designed to present an individual's professional identity in a simple and visually appealing format.
+
+The application displays a profile photograph, personal introduction, technical skills, and contact options. It follows modern Material 3 design principles and provides a responsive interface for different screen orientations and accessibility settings.
+
+This project demonstrates fundamental Flutter development concepts, reusable UI components, responsive layouts, theme management, and external application integration.
+
+## 2. Key Features
+
+- **Profile Information:** Displays profile photograph, name, professional role, and biography.
+- **Technical Skills:** Presents technical skills using visually organized rounded chips.
+- **Email Integration:** Opens the device's email application through a mailto link.
+- **LinkedIn Integration:** Opens the LinkedIn profile through an external URL.
+- **Modern UI:** Uses Material 3 components with a professional light theme.
+- **Responsive Layout:** Supports portrait and landscape screen orientations.
+- **Accessibility:** Supports larger system font sizes without layout overflow.
+- **Reusable Components:** Maintains a modular and organized Flutter architecture.
+
+## 3. Application Screenshots
+
+### Portrait Mode
+
+\<p align="center">
+&#x20; \<img src="screenshots/portrait.png" alt="Profile Card App Portrait Screenshot" width="280"/>
+\</p>
+
+### Landscape Mode
+
+\<p align="center">
+&#x20; \<img src="screenshots/landscape.png" alt="Profile Card App Landscape Screenshot" width="650"/>
+\</p>
+
+## 4. Technology Stack
+
+| Technology         | Purpose                                 |
+| ------------------ | --------------------------------------- |
+| Flutter            | Mobile application framework            |
+| Dart               | Application programming language        |
+| Material 3         | User interface design system            |
+| url_launcher       | Email and external link integration     |
+| Android Studio     | Emulator and Android development        |
+| Visual Studio Code | Development environment                 |
+| Git & GitHub       | Version control and source code hosting |
+
+## 5. Project Structure
+
+```text
+profile_card_app/
+│
+├── android/
+│
+├── assets/
+│   └── avatars/
+│       ├── avatar_1.png
+│       ├── avatar_2.png
+│       ├── avatar_3.png
+│       ├── avatar_4.png
+│       ├── avatar_5.png
+│       └── avatar_6.png
+│
+├── lib/
+│   ├── main.dart
+│   │
+│   ├── data/
+│   │   └── profile_data.dart
+│   │
+│   ├── screens/
+│   │   └── profile_screen.dart
+│   │
+│   ├── theme/
+│   │   └── app_theme.dart
+│   │
+│   └── widgets/
+│       ├── profile_header.dart
+│       ├── skill_chip.dart
+│       └── contact_buttons.dart
+│
+├── screenshots/
+│   ├── portrait.png
+│   └── landscape.png
+│
+├── test/
+│   └── widget_test.dart
+│
+├── pubspec.yaml
+├── pubspec.lock
+├── analysis_options.yaml
+├── .gitignore
+└── README.md
+```
+
+## 6. Application Configuration
+
+### Prerequisites
+
+Before running the application, ensure the following tools are installed:
+
+- Flutter SDK
+- Dart SDK (included with Flutter)
+- Android Studio
+- Visual Studio Code
+- Android Emulator or physical Android device
+
+Verify your Flutter installation:
+
+```bash
+flutter doctor
+```
+
+### Clone the Repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+Navigate to the project directory:
+
+```bash
+cd profile_card_app
+```
+
+### Install Dependencies
+
+```bash
+flutter pub get
+```
+
+### Run the Application
+
+Start your Android emulator and execute:
+
+```bash
+flutter run
+```
+
+## 7. Build Android APK
+
+To generate a release APK:
+
+```bash
+flutter build apk --release
+```
+
+The generated APK will be available at:
+
+```text
+build/app/outputs/flutter-apk/app-release.apk
+```
+
+The APK can be installed on a compatible Android device for testing.
+
+## 8. Customization
+
+The application uses a modular structure, making profile information easy to update.
+
+| Customization                 | File                              |
+| ----------------------------- | --------------------------------- |
+| Name, role and biography      | `lib/data/profile_data.dart`      |
+| Technical skills              | `lib/data/profile_data.dart`      |
+| Email address                 | `lib/data/profile_data.dart`      |
+| LinkedIn URL                  | `lib/data/profile_data.dart`      |
+| Profile photograph            | `assets/avatars/`                 |
+| Application colours and theme | `lib/theme/app_theme.dart`        |
+| Profile layout                | `lib/screens/profile_screen.dart` |
+
+Update the profile information in the data file and replace the avatar asset when required.
+
+## 9. Testing and Verification
+
+The application was tested using Flutter tools and an Android emulator.
+
+| Verification                     | Result     |
+| -------------------------------- | ---------- |
+| Dependency installation          | Passed     |
+| Dart formatting                  | Passed     |
+| Flutter static analysis          | Passed     |
+| Widget tests                     | 3/3 Passed |
+| Portrait layout                  | Passed     |
+| Landscape layout                 | Passed     |
+| Large font scaling               | Passed     |
+| Contact link handling            | Tested     |
+| Android debug APK build          | Successful |
+| Emulator installation and launch | Successful |
+
+**Testing commands:**
+
+```bash
+dart format lib test
+flutter analyze
+flutter test
+flutter build apk --debug
+```
+
+## 10. Future Enhancements
+
+Potential improvements for future versions include:
+
+- Editable profile information.
+- Additional social media integrations.
+- Profile sharing functionality.
+- Multiple theme customization options.
+- Enhanced profile animations.
+
+## 11. Author
+
+**M. Aswin Muthaiya**
+
+B.Tech – Information Technology
+
+Interested in Flutter Development, Full Stack Development, Artificial Intelligence, and Mobile Application Development.
+
+---
+
+## 12. License
+
+No open-source license has currently been specified for this project.
+
+---
+
+\<p align="center">   \*\*Built with Flutter and Dart\*\* \</p>
+
+\<p align="center">   A simple step towards building modern mobile applications. \</p>
